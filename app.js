@@ -20,8 +20,9 @@
 
 
 // 全局引入
-// import '@babel/polyfill'
-// 全局引入 @babel/polyfill 的这种方式可能会导入代码中不需要的 polyfill，从而使打包体积更大
+// import 'core-js/stable'
+// import 'regenerator-runtime/runtime'
+// 全局引入 polyfill 的这种方式可能会导入代码中不需要的 polyfill，从而使打包体积更大
 // 更改 .babelrc，只转译我们使用到的
 
 // 测试ES6 语法是否通过 babel 转译
